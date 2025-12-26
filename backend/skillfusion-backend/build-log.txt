@@ -1,0 +1,655 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.fusesource.jansi.internal.JansiLoader in an unnamed module (file:/c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/tools/apache-maven-3.9.6/lib/jansi-2.4.0.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/tools/apache-maven-3.9.6/lib/guava-32.0.1-jre.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.skillfusion:skillfusion-backend >-----------------
+[INFO] Building SkillFusion Backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ skillfusion-backend ---
+[INFO] Deleting c:\Users\ACER\OneDrive\Desktop\SkillFusion\backend\skillfusion-backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ skillfusion-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ skillfusion-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 35 source files with javac [debug release 17] to target\classes
+[INFO] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/util/JwtUtil.java: c:\Users\ACER\OneDrive\Desktop\SkillFusion\backend\skillfusion-backend\src\main\java\com\skillfusion\util\JwtUtil.java uses or overrides a deprecated API.
+[INFO] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/util/JwtUtil.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[27,62] cannot find symbol
+  symbol:   method getSessionId()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[27,82] cannot find symbol
+  symbol:   method getUserId()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[32,20] cannot find symbol
+  symbol:   method getSessionId()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[33,20] cannot find symbol
+  symbol:   method getUserId()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[34,20] cannot find symbol
+  symbol:   method getTargetUserId()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[35,20] cannot find symbol
+  symbol:   method getRating()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[36,20] cannot find symbol
+  symbol:   method getComment()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[41,29] cannot find symbol
+  symbol:   method getTargetUserId()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[44,39] cannot find symbol
+  symbol:   method getUserId()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[45,39] cannot find symbol
+  symbol:   method getTargetUserId()
+  location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[47,27] cannot find symbol
+  symbol:   method getId()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[73,25] cannot find symbol
+  symbol:   method getComment()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[72,25] cannot find symbol
+  symbol:   method getRating()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[71,25] cannot find symbol
+  symbol:   method getTargetUserId()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[70,25] cannot find symbol
+  symbol:   method getUserId()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[69,25] cannot find symbol
+  symbol:   method getSessionId()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[68,25] cannot find symbol
+  symbol:   method getId()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[23,29] constructor Feedback in class com.skillfusion.model.Feedback cannot be applied to given types;
+  required: java.lang.Long,java.lang.Long,java.lang.Long,java.lang.Integer,java.lang.String
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[24,17] cannot find symbol
+  symbol:   method setId(long)
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[25,17] cannot find symbol
+  symbol:   method setSessionId(long)
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[26,17] cannot find symbol
+  symbol:   method setUserId(long)
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[27,17] cannot find symbol
+  symbol:   method setTargetUserId(long)
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[28,17] cannot find symbol
+  symbol:   method setRating(int)
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[29,17] cannot find symbol
+  symbol:   method setComment(java.lang.String)
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[30,17] cannot find symbol
+  symbol:   method setCreatedAt(java.time.LocalDateTime)
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[41,35] cannot find symbol
+  symbol:   method getSessionId()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[42,35] cannot find symbol
+  symbol:   method getUserId()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[43,35] cannot find symbol
+  symbol:   method getTargetUserId()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[44,34] cannot find symbol
+  symbol:   method getRating()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[45,37] cannot find symbol
+  symbol:   method getComment()
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[49,17] cannot find symbol
+  symbol:   method setId(long)
+  location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[23,21] constructor User in class com.skillfusion.model.User cannot be applied to given types;
+  required: java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[24,13] cannot find symbol
+  symbol:   method setId(long)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[25,13] cannot find symbol
+  symbol:   method setName(java.lang.String)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[26,13] cannot find symbol
+  symbol:   method setEmail(java.lang.String)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[27,13] cannot find symbol
+  symbol:   method setPassword(java.lang.String)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[28,13] cannot find symbol
+  symbol:   method setRole(java.lang.String)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[29,13] cannot find symbol
+  symbol:   method setSkillsOffered(java.lang.String)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[30,13] cannot find symbol
+  symbol:   method setSkillsWanted(java.lang.String)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[31,13] cannot find symbol
+  symbol:   method setRating(double)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[32,13] cannot find symbol
+  symbol:   method setBio(java.lang.String)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[33,13] cannot find symbol
+  symbol:   method setAvailability(java.lang.String)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[34,13] cannot find symbol
+  symbol:   method setTotalSessions(int)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[35,13] cannot find symbol
+  symbol:   method setCreatedAt(java.time.LocalDateTime)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[36,13] cannot find symbol
+  symbol:   method setUpdatedAt(java.time.LocalDateTime)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[48,33] cannot find symbol
+  symbol:   method getName()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[49,33] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[50,33] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[51,33] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[52,33] cannot find symbol
+  symbol:   method getSkillsOffered()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[53,33] cannot find symbol
+  symbol:   method getSkillsWanted()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[54,33] cannot find symbol
+  symbol:   method getBio()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[55,33] cannot find symbol
+  symbol:   method getAvailability()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[56,33] cannot find symbol
+  symbol:   method getRating()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[56,60] cannot find symbol
+  symbol:   method getRating()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[57,31] cannot find symbol
+  symbol:   method getTotalSessions()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[57,65] cannot find symbol
+  symbol:   method getTotalSessions()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[61,13] cannot find symbol
+  symbol:   method setId(long)
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[86,38] cannot find symbol
+  symbol:   method getName()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[86,54] cannot find symbol
+  symbol:   method getSkillsOffered()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[86,79] cannot find symbol
+  symbol:   method getSkillsWanted()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,21] cannot find symbol
+  symbol:   method getBio()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,36] cannot find symbol
+  symbol:   method getAvailability()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,60] cannot find symbol
+  symbol:   method getRating()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,78] cannot find symbol
+  symbol:   method getTotalSessions()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,103] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[23,27] constructor Rewards in class com.skillfusion.model.Rewards cannot be applied to given types;
+  required: java.lang.Long,java.lang.Integer,java.lang.String,java.lang.Integer,java.lang.String
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[24,16] cannot find symbol
+  symbol:   method setId(long)
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[25,16] cannot find symbol
+  symbol:   method setUserId(long)
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[26,16] cannot find symbol
+  symbol:   method setPoints(int)
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[27,16] cannot find symbol
+  symbol:   method setBadgeName(java.lang.String)
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[28,16] cannot find symbol
+  symbol:   method setLevel(int)
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[29,16] cannot find symbol
+  symbol:   method setAchievement(java.lang.String)
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[30,16] cannot find symbol
+  symbol:   method setEarnedAt(java.time.LocalDateTime)
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[41,34] cannot find symbol
+  symbol:   method getUserId()
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[42,33] cannot find symbol
+  symbol:   method getPoints()
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[43,36] cannot find symbol
+  symbol:   method getBadgeName()
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[44,33] cannot find symbol
+  symbol:   method getLevel()
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[45,36] cannot find symbol
+  symbol:   method getAchievement()
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[49,16] cannot find symbol
+  symbol:   method setId(long)
+  location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[24,27] constructor Session in class com.skillfusion.model.Session cannot be applied to given types;
+  required: java.lang.Long,java.lang.Long,java.lang.Long,java.time.LocalDateTime,java.lang.String,java.lang.String,java.lang.Integer,java.lang.String
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[25,16] cannot find symbol
+  symbol:   method setId(long)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[26,16] cannot find symbol
+  symbol:   method setTeacherId(long)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[27,16] cannot find symbol
+  symbol:   method setLearnerId(long)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[28,16] cannot find symbol
+  symbol:   method setSkillId(long)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[29,16] cannot find symbol
+  symbol:   method setScheduledTime(java.time.LocalDateTime)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[30,16] cannot find symbol
+  symbol:   method setMode(java.lang.String)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[31,16] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[32,16] cannot find symbol
+  symbol:   method setDuration(int)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[33,16] cannot find symbol
+  symbol:   method setMeetingLink(java.lang.String)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[34,16] cannot find symbol
+  symbol:   method setCreatedAt(java.time.LocalDateTime)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[35,16] cannot find symbol
+  symbol:   method setUpdatedAt(java.time.LocalDateTime)
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[47,34] cannot find symbol
+  symbol:   method getTeacherId()
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[48,34] cannot find symbol
+  symbol:   method getLearnerId()
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[49,34] cannot find symbol
+  symbol:   method getSkillId()
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[50,36] cannot find symbol
+  symbol:   method getScheduledTime()
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[51,36] cannot find symbol
+  symbol:   method getMode()
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[52,36] cannot find symbol
+  symbol:   method getStatus()
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[53,33] cannot find symbol
+  symbol:   method getDuration()
+  location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[54,36] cannot find symbol
+  symbol:   method getMeetingLink()
+  location: variable session of type com.skillfusion.model.Session
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.081 s
+[INFO] Finished at: 2025-12-05T01:10:50+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project skillfusion-backend: Compilation failure: Compilation failure: 
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[27,62] cannot find symbol
+[ERROR]   symbol:   method getSessionId()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[27,82] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[32,20] cannot find symbol
+[ERROR]   symbol:   method getSessionId()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[33,20] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[34,20] cannot find symbol
+[ERROR]   symbol:   method getTargetUserId()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[35,20] cannot find symbol
+[ERROR]   symbol:   method getRating()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[36,20] cannot find symbol
+[ERROR]   symbol:   method getComment()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[41,29] cannot find symbol
+[ERROR]   symbol:   method getTargetUserId()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[44,39] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[45,39] cannot find symbol
+[ERROR]   symbol:   method getTargetUserId()
+[ERROR]   location: variable dto of type com.skillfusion.dto.FeedbackDto
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[47,27] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[73,25] cannot find symbol
+[ERROR]   symbol:   method getComment()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[72,25] cannot find symbol
+[ERROR]   symbol:   method getRating()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[71,25] cannot find symbol
+[ERROR]   symbol:   method getTargetUserId()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[70,25] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[69,25] cannot find symbol
+[ERROR]   symbol:   method getSessionId()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/service/FeedbackService.java:[68,25] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[23,29] constructor Feedback in class com.skillfusion.model.Feedback cannot be applied to given types;
+[ERROR]   required: java.lang.Long,java.lang.Long,java.lang.Long,java.lang.Integer,java.lang.String
+[ERROR]   found:    no arguments
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[24,17] cannot find symbol
+[ERROR]   symbol:   method setId(long)
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[25,17] cannot find symbol
+[ERROR]   symbol:   method setSessionId(long)
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[26,17] cannot find symbol
+[ERROR]   symbol:   method setUserId(long)
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[27,17] cannot find symbol
+[ERROR]   symbol:   method setTargetUserId(long)
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[28,17] cannot find symbol
+[ERROR]   symbol:   method setRating(int)
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[29,17] cannot find symbol
+[ERROR]   symbol:   method setComment(java.lang.String)
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[30,17] cannot find symbol
+[ERROR]   symbol:   method setCreatedAt(java.time.LocalDateTime)
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[41,35] cannot find symbol
+[ERROR]   symbol:   method getSessionId()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[42,35] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[43,35] cannot find symbol
+[ERROR]   symbol:   method getTargetUserId()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[44,34] cannot find symbol
+[ERROR]   symbol:   method getRating()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[45,37] cannot find symbol
+[ERROR]   symbol:   method getComment()
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/FeedbackRepository.java:[49,17] cannot find symbol
+[ERROR]   symbol:   method setId(long)
+[ERROR]   location: variable feedback of type com.skillfusion.model.Feedback
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[23,21] constructor User in class com.skillfusion.model.User cannot be applied to given types;
+[ERROR]   required: java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String
+[ERROR]   found:    no arguments
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[24,13] cannot find symbol
+[ERROR]   symbol:   method setId(long)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[25,13] cannot find symbol
+[ERROR]   symbol:   method setName(java.lang.String)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[26,13] cannot find symbol
+[ERROR]   symbol:   method setEmail(java.lang.String)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[27,13] cannot find symbol
+[ERROR]   symbol:   method setPassword(java.lang.String)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[28,13] cannot find symbol
+[ERROR]   symbol:   method setRole(java.lang.String)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[29,13] cannot find symbol
+[ERROR]   symbol:   method setSkillsOffered(java.lang.String)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[30,13] cannot find symbol
+[ERROR]   symbol:   method setSkillsWanted(java.lang.String)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[31,13] cannot find symbol
+[ERROR]   symbol:   method setRating(double)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[32,13] cannot find symbol
+[ERROR]   symbol:   method setBio(java.lang.String)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[33,13] cannot find symbol
+[ERROR]   symbol:   method setAvailability(java.lang.String)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[34,13] cannot find symbol
+[ERROR]   symbol:   method setTotalSessions(int)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[35,13] cannot find symbol
+[ERROR]   symbol:   method setCreatedAt(java.time.LocalDateTime)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[36,13] cannot find symbol
+[ERROR]   symbol:   method setUpdatedAt(java.time.LocalDateTime)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[48,33] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[49,33] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[50,33] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[51,33] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[52,33] cannot find symbol
+[ERROR]   symbol:   method getSkillsOffered()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[53,33] cannot find symbol
+[ERROR]   symbol:   method getSkillsWanted()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[54,33] cannot find symbol
+[ERROR]   symbol:   method getBio()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[55,33] cannot find symbol
+[ERROR]   symbol:   method getAvailability()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[56,33] cannot find symbol
+[ERROR]   symbol:   method getRating()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[56,60] cannot find symbol
+[ERROR]   symbol:   method getRating()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[57,31] cannot find symbol
+[ERROR]   symbol:   method getTotalSessions()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[57,65] cannot find symbol
+[ERROR]   symbol:   method getTotalSessions()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[61,13] cannot find symbol
+[ERROR]   symbol:   method setId(long)
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[86,38] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[86,54] cannot find symbol
+[ERROR]   symbol:   method getSkillsOffered()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[86,79] cannot find symbol
+[ERROR]   symbol:   method getSkillsWanted()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,21] cannot find symbol
+[ERROR]   symbol:   method getBio()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,36] cannot find symbol
+[ERROR]   symbol:   method getAvailability()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,60] cannot find symbol
+[ERROR]   symbol:   method getRating()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,78] cannot find symbol
+[ERROR]   symbol:   method getTotalSessions()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/UserRepository.java:[87,103] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.skillfusion.model.User
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[23,27] constructor Rewards in class com.skillfusion.model.Rewards cannot be applied to given types;
+[ERROR]   required: java.lang.Long,java.lang.Integer,java.lang.String,java.lang.Integer,java.lang.String
+[ERROR]   found:    no arguments
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[24,16] cannot find symbol
+[ERROR]   symbol:   method setId(long)
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[25,16] cannot find symbol
+[ERROR]   symbol:   method setUserId(long)
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[26,16] cannot find symbol
+[ERROR]   symbol:   method setPoints(int)
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[27,16] cannot find symbol
+[ERROR]   symbol:   method setBadgeName(java.lang.String)
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[28,16] cannot find symbol
+[ERROR]   symbol:   method setLevel(int)
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[29,16] cannot find symbol
+[ERROR]   symbol:   method setAchievement(java.lang.String)
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[30,16] cannot find symbol
+[ERROR]   symbol:   method setEarnedAt(java.time.LocalDateTime)
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[41,34] cannot find symbol
+[ERROR]   symbol:   method getUserId()
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[42,33] cannot find symbol
+[ERROR]   symbol:   method getPoints()
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[43,36] cannot find symbol
+[ERROR]   symbol:   method getBadgeName()
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[44,33] cannot find symbol
+[ERROR]   symbol:   method getLevel()
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[45,36] cannot find symbol
+[ERROR]   symbol:   method getAchievement()
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/RewardsRepository.java:[49,16] cannot find symbol
+[ERROR]   symbol:   method setId(long)
+[ERROR]   location: variable rewards of type com.skillfusion.model.Rewards
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[24,27] constructor Session in class com.skillfusion.model.Session cannot be applied to given types;
+[ERROR]   required: java.lang.Long,java.lang.Long,java.lang.Long,java.time.LocalDateTime,java.lang.String,java.lang.String,java.lang.Integer,java.lang.String
+[ERROR]   found:    no arguments
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[25,16] cannot find symbol
+[ERROR]   symbol:   method setId(long)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[26,16] cannot find symbol
+[ERROR]   symbol:   method setTeacherId(long)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[27,16] cannot find symbol
+[ERROR]   symbol:   method setLearnerId(long)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[28,16] cannot find symbol
+[ERROR]   symbol:   method setSkillId(long)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[29,16] cannot find symbol
+[ERROR]   symbol:   method setScheduledTime(java.time.LocalDateTime)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[30,16] cannot find symbol
+[ERROR]   symbol:   method setMode(java.lang.String)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[31,16] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[32,16] cannot find symbol
+[ERROR]   symbol:   method setDuration(int)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[33,16] cannot find symbol
+[ERROR]   symbol:   method setMeetingLink(java.lang.String)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[34,16] cannot find symbol
+[ERROR]   symbol:   method setCreatedAt(java.time.LocalDateTime)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[35,16] cannot find symbol
+[ERROR]   symbol:   method setUpdatedAt(java.time.LocalDateTime)
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[47,34] cannot find symbol
+[ERROR]   symbol:   method getTeacherId()
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[48,34] cannot find symbol
+[ERROR]   symbol:   method getLearnerId()
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[49,34] cannot find symbol
+[ERROR]   symbol:   method getSkillId()
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[50,36] cannot find symbol
+[ERROR]   symbol:   method getScheduledTime()
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[51,36] cannot find symbol
+[ERROR]   symbol:   method getMode()
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[52,36] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[53,33] cannot find symbol
+[ERROR]   symbol:   method getDuration()
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] /c:/Users/ACER/OneDrive/Desktop/SkillFusion/backend/skillfusion-backend/src/main/java/com/skillfusion/repository/SessionRepository.java:[54,36] cannot find symbol
+[ERROR]   symbol:   method getMeetingLink()
+[ERROR]   location: variable session of type com.skillfusion.model.Session
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

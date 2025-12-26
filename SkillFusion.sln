@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "microservices", "microservices", "{8A367DDA-5161-A942-4F09-60E4726C9306}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "analytics-service", "microservices\analytics-service\analytics-service.csproj", "{1914DCCF-789F-7B5D-DFE0-9E3A94A85138}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1914DCCF-789F-7B5D-DFE0-9E3A94A85138}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1914DCCF-789F-7B5D-DFE0-9E3A94A85138}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1914DCCF-789F-7B5D-DFE0-9E3A94A85138}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1914DCCF-789F-7B5D-DFE0-9E3A94A85138}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1914DCCF-789F-7B5D-DFE0-9E3A94A85138} = {8A367DDA-5161-A942-4F09-60E4726C9306}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {675DB04D-4F37-4937-B5B1-220F22DB4187}
+	EndGlobalSection
+EndGlobal
