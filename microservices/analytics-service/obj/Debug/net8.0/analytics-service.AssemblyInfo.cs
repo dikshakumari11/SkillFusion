@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("analytics-service")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26d2f14304d7a614cc61252a2ed93c35b355541b")]
 [assembly: System.Reflection.AssemblyProductAttribute("analytics-service")]
 [assembly: System.Reflection.AssemblyTitleAttribute("analytics-service")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
