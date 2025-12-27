@@ -1,0 +1,8 @@
+backend/
+microservices/
+*.bat
+*.ps1
+.settings/
+.project
+SkillFusion.sln
+docs/

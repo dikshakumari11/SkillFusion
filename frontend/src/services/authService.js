@@ -1,6 +1,6 @@
 import api from './api';
 
-export const authService = {
+export const authService ={
     signup: async (userData) => {
         const response = await api.post('/auth/signup', userData);
         if (response.data.token) {
