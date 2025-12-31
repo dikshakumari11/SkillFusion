@@ -8,7 +8,12 @@ microservices/*/node_modules/
 frontend/dist/
 frontend/build/
 backend/target/
+backend/skillfusion-backend/target/
+**/target/
 *.class
+*.jar
+*.war
+*.ear
 
 # IDE
 .vscode/
