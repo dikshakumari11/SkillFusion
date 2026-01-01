@@ -1,4 +1,4 @@
-export const API_BASE_URL = 'http://localhost:8080/api';
+export const API_BASE_URL = 'https://skillfusion-production-6fd5.up.railway.app/api';
 export const CHAT_SERVICE_URL = 'http://localhost:3001';
 export const ANALYTICS_SERVICE_URL = 'http://localhost:5000/api';
 
