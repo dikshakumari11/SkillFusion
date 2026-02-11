@@ -26,11 +26,11 @@ const Home = () => {
                             </Link>
                         </div>
                     </div>
-                    <div className="animate-slide-in-right">
+                    <div className="animate-slide-in-right flex justify-center">
                         <img
-                            src="/api/placeholder/600/500"
+                            src="/hero-image.png"
                             alt="People learning and teaching skills"
-                            className="rounded-2xl shadow-2xl animate-float"
+                            className="rounded-2xl shadow-2xl animate-float max-w-sm lg:max-w-md"
                         />
                     </div>
                 </div>

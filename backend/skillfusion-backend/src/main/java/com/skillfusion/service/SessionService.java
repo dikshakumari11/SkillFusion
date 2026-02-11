@@ -34,6 +34,11 @@ public class SessionService {
         userRepository.findById(session.getLearnerId())
                 .orElseThrow(() -> new RuntimeException("Learner not found"));
 
+        // Set initial status to PENDING
+        if (session.getStatus() == null) {
+            session.setStatus("PENDING");
+        }
+
         // Generate meeting link
         if (session.getMeetingLink() == null || session.getMeetingLink().isEmpty()) {
             session.setMeetingLink("https://meet.skillfusion.com/" + UUID.randomUUID().toString());
@@ -53,6 +58,54 @@ public class SessionService {
         return sessionRepository.findUpcomingSessions(userId).stream()
                 .map(this::convertToDto)
                 .collect(Collectors.toList());
+    }
+
+    public List<SessionDto> getMentorPendingSessions(Long mentorId) {
+        return sessionRepository.findPendingByMentorId(mentorId).stream()
+                .map(this::convertToDto)
+                .collect(Collectors.toList());
+    }
+
+    public List<SessionDto> getLearnerAcceptedSessions(Long learnerId) {
+        return sessionRepository.findAcceptedByLearnerId(learnerId).stream()
+                .map(this::convertToDto)
+                .collect(Collectors.toList());
+    }
+
+    public SessionDto acceptSession(Long sessionId, String proposedSlots) {
+        Session session = sessionRepository.findById(sessionId)
+                .orElseThrow(() -> new RuntimeException("Session not found"));
+
+        if (!"PENDING".equals(session.getStatus())) {
+            throw new RuntimeException("Session is not in pending status");
+        }
+
+        session = sessionRepository.acceptSession(sessionId, proposedSlots);
+        return convertToDto(session);
+    }
+
+    public SessionDto declineSession(Long sessionId, String reason) {
+        Session session = sessionRepository.findById(sessionId)
+                .orElseThrow(() -> new RuntimeException("Session not found"));
+
+        if (!"PENDING".equals(session.getStatus())) {
+            throw new RuntimeException("Session is not in pending status");
+        }
+
+        session = sessionRepository.declineSession(sessionId, reason);
+        return convertToDto(session);
+    }
+
+    public SessionDto confirmTimeSlot(Long sessionId, String timeSlot, LocalDateTime scheduledTime) {
+        Session session = sessionRepository.findById(sessionId)
+                .orElseThrow(() -> new RuntimeException("Session not found"));
+
+        if (!"ACCEPTED".equals(session.getStatus())) {
+            throw new RuntimeException("Session must be accepted before confirming time slot");
+        }
+
+        session = sessionRepository.confirmTimeSlot(sessionId, timeSlot, scheduledTime);
+        return convertToDto(session);
     }
 
     public SessionDto updateSessionStatus(Long sessionId, String status) {
@@ -89,18 +142,22 @@ public class SessionService {
         User learner = userRepository.findById(session.getLearnerId()).orElse(null);
         Skill skill = skillRepository.findById(session.getSkillId()).orElse(null);
 
-        return new SessionDto(
-                session.getId(),
-                session.getTeacherId(),
-                teacher != null ? teacher.getName() : "Unknown",
-                session.getLearnerId(),
-                learner != null ? learner.getName() : "Unknown",
-                session.getSkillId(),
-                skill != null ? skill.getName() : "Unknown",
-                session.getScheduledTime(),
-                session.getMode(),
-                session.getStatus(),
-                session.getDuration(),
-                session.getMeetingLink());
+        SessionDto dto = new SessionDto();
+        dto.setId(session.getId());
+        dto.setTeacherId(session.getTeacherId());
+        dto.setTeacherName(teacher != null ? teacher.getName() : "Unknown");
+        dto.setLearnerId(session.getLearnerId());
+        dto.setLearnerName(learner != null ? learner.getName() : "Unknown");
+        dto.setSkillId(session.getSkillId());
+        dto.setSkillName(skill != null ? skill.getName() : "Unknown");
+        dto.setScheduledTime(session.getScheduledTime());
+        dto.setTimeSlot(session.getTimeSlot());
+        dto.setProposedSlots(session.getProposedSlots());
+        dto.setMode(session.getMode());
+        dto.setStatus(session.getStatus());
+        dto.setDeclineReason(session.getDeclineReason());
+        dto.setDuration(session.getDuration());
+        dto.setMeetingLink(session.getMeetingLink());
+        return dto;
     }
 }

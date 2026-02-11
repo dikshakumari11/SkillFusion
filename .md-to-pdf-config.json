@@ -1,0 +1,19 @@
+{
+  "pdf_options": {
+    "format": "A4",
+    "margin": {
+      "top": "20mm",
+      "right": "20mm",
+      "bottom": "20mm",
+      "left": "20mm"
+    },
+    "printBackground": true,
+    "displayHeaderFooter": true,
+    "headerTemplate": "<div style='font-size: 10px; text-align: center; width: 100%;'>SkillFusion - Data Flow Architecture</div>",
+    "footerTemplate": "<div style='font-size: 10px; text-align: center; width: 100%;'><span class='pageNumber'></span> / <span class='totalPages'></span></div>"
+  },
+  "stylesheet_encoding": "utf-8",
+  "launch_options": {
+    "args": ["--no-sandbox"]
+  }
+}

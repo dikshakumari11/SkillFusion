@@ -65,6 +65,11 @@ const Login = () => {
                                     placeholder="••••••••"
                                     required
                                 />
+                                <div className="text-right mt-2">
+                                    <Link to="/forgot-password" className="text-sm text-cyan-500 hover:text-cyan-400 transition">
+                                        Forgot Password?
+                                    </Link>
+                                </div>
                             </div>
 
                             <button

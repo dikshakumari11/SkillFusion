@@ -8,6 +8,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.time.LocalDateTime;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -20,12 +21,14 @@ public class SessionController {
     private SessionService sessionService;
 
     @PostMapping
-    public ResponseEntity<SessionDto> createSession(@RequestBody Session session) {
+    public ResponseEntity<?> createSession(@RequestBody Session session) {
         try {
             SessionDto created = sessionService.createSession(session);
             return ResponseEntity.ok(created);
         } catch (Exception e) {
-            return ResponseEntity.badRequest().build();
+            Map<String, String> error = new HashMap<>();
+            error.put("error", e.getMessage());
+            return ResponseEntity.badRequest().body(error);
         }
     }
 
@@ -41,37 +44,95 @@ public class SessionController {
         return ResponseEntity.ok(sessions);
     }
 
+    @GetMapping("/mentor/{mentorId}/pending")
+    public ResponseEntity<List<SessionDto>> getMentorPendingSessions(@PathVariable Long mentorId) {
+        List<SessionDto> sessions = sessionService.getMentorPendingSessions(mentorId);
+        return ResponseEntity.ok(sessions);
+    }
+
+    @GetMapping("/learner/{learnerId}/accepted")
+    public ResponseEntity<List<SessionDto>> getLearnerAcceptedSessions(@PathVariable Long learnerId) {
+        List<SessionDto> sessions = sessionService.getLearnerAcceptedSessions(learnerId);
+        return ResponseEntity.ok(sessions);
+    }
+
+    @PostMapping("/{id}/accept")
+    public ResponseEntity<?> acceptSession(@PathVariable Long id, @RequestBody Map<String, String> body) {
+        try {
+            String proposedSlots = body.get("proposedSlots");
+            SessionDto updated = sessionService.acceptSession(id, proposedSlots);
+            return ResponseEntity.ok(updated);
+        } catch (Exception e) {
+            Map<String, String> error = new HashMap<>();
+            error.put("error", e.getMessage());
+            return ResponseEntity.badRequest().body(error);
+        }
+    }
+
+    @PostMapping("/{id}/decline")
+    public ResponseEntity<?> declineSession(@PathVariable Long id, @RequestBody Map<String, String> body) {
+        try {
+            String reason = body.get("reason");
+            SessionDto updated = sessionService.declineSession(id, reason);
+            return ResponseEntity.ok(updated);
+        } catch (Exception e) {
+            Map<String, String> error = new HashMap<>();
+            error.put("error", e.getMessage());
+            return ResponseEntity.badRequest().body(error);
+        }
+    }
+
+    @PostMapping("/{id}/confirm-slot")
+    public ResponseEntity<?> confirmTimeSlot(@PathVariable Long id, @RequestBody Map<String, String> body) {
+        try {
+            String timeSlot = body.get("timeSlot");
+            LocalDateTime scheduledTime = LocalDateTime.parse(body.get("scheduledTime"));
+            SessionDto updated = sessionService.confirmTimeSlot(id, timeSlot, scheduledTime);
+            return ResponseEntity.ok(updated);
+        } catch (Exception e) {
+            Map<String, String> error = new HashMap<>();
+            error.put("error", e.getMessage());
+            return ResponseEntity.badRequest().body(error);
+        }
+    }
+
     @PutMapping("/{id}/status")
-    public ResponseEntity<SessionDto> updateStatus(@PathVariable Long id,
-            @RequestBody Map<String, String> body) {
+    public ResponseEntity<?> updateStatus(@PathVariable Long id, @RequestBody Map<String, String> body) {
         try {
             String status = body.get("status");
             SessionDto updated = sessionService.updateSessionStatus(id, status);
             return ResponseEntity.ok(updated);
         } catch (Exception e) {
-            return ResponseEntity.badRequest().build();
+            Map<String, String> error = new HashMap<>();
+            error.put("error", e.getMessage());
+            return ResponseEntity.badRequest().body(error);
         }
     }
 
     @PutMapping("/{id}/reschedule")
-    public ResponseEntity<SessionDto> reschedule(@PathVariable Long id,
-            @RequestBody Map<String, String> body) {
+    public ResponseEntity<?> reschedule(@PathVariable Long id, @RequestBody Map<String, String> body) {
         try {
             LocalDateTime newTime = LocalDateTime.parse(body.get("scheduledTime"));
             SessionDto updated = sessionService.rescheduleSession(id, newTime);
             return ResponseEntity.ok(updated);
         } catch (Exception e) {
-            return ResponseEntity.badRequest().build();
+            Map<String, String> error = new HashMap<>();
+            error.put("error", e.getMessage());
+            return ResponseEntity.badRequest().body(error);
         }
     }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity<Void> cancelSession(@PathVariable Long id) {
+    public ResponseEntity<?> cancelSession(@PathVariable Long id) {
         try {
             sessionService.cancelSession(id);
-            return ResponseEntity.ok().build();
+            Map<String, String> response = new HashMap<>();
+            response.put("message", "Session cancelled successfully");
+            return ResponseEntity.ok(response);
         } catch (Exception e) {
-            return ResponseEntity.badRequest().build();
+            Map<String, String> error = new HashMap<>();
+            error.put("error", e.getMessage());
+            return ResponseEntity.badRequest().body(error);
         }
     }
 }

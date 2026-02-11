@@ -1,6 +1,6 @@
 import api from './api';
 
-export const authService ={
+export const authService = {
     signup: async (userData) => {
         const response = await api.post('/auth/signup', userData);
         if (response.data.token) {
@@ -49,6 +49,11 @@ export const sessionService = {
     createSession: (sessionData) => api.post('/sessions', sessionData),
     getUserSessions: (userId) => api.get(`/sessions/user/${userId}`),
     getUpcomingSessions: (userId) => api.get(`/sessions/user/${userId}/upcoming`),
+    getMentorPendingSessions: (mentorId) => api.get(`/sessions/mentor/${mentorId}/pending`),
+    getLearnerAcceptedSessions: (learnerId) => api.get(`/sessions/learner/${learnerId}/accepted`),
+    acceptSession: (sessionId, proposedSlots) => api.post(`/sessions/${sessionId}/accept`, { proposedSlots }),
+    declineSession: (sessionId, reason) => api.post(`/sessions/${sessionId}/decline`, { reason }),
+    confirmTimeSlot: (sessionId, timeSlot, scheduledTime) => api.post(`/sessions/${sessionId}/confirm-slot`, { timeSlot, scheduledTime }),
     updateStatus: (sessionId, status) => api.put(`/sessions/${sessionId}/status`, { status }),
     reschedule: (sessionId, scheduledTime) => api.put(`/sessions/${sessionId}/reschedule`, { scheduledTime }),
     cancel: (sessionId) => api.delete(`/sessions/${sessionId}`)

@@ -1,6 +1,6 @@
-export const API_BASE_URL = 'https://skillfusion-production-6fd5.up.railway.app/api';
-export const CHAT_SERVICE_URL = 'http://localhost:3001';
-export const ANALYTICS_SERVICE_URL = 'http://localhost:5000/api';
+export const API_BASE_URL = 'http://localhost:9090/api';
+export const CHAT_SERVICE_URL = 'http://localhost:4001';
+export const ANALYTICS_SERVICE_URL = 'http://localhost:6000/api';
 
 export const SKILL_CATEGORIES = [
     'Programming',

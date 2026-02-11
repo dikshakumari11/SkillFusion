@@ -4,7 +4,7 @@ echo Starting SkillFusion - Full Stack App
 echo ========================================
 echo.
 
-echo [1/2] Starting Backend on port 8080...
+echo [1/2] Starting Backend on port 9090...
 cd /d "%~dp0"
 start "SkillFusion Backend" cmd /k "cd backend && start-server.bat"
 
@@ -17,7 +17,7 @@ echo.
 echo ========================================
 echo SkillFusion Started Successfully!
 echo ========================================
-echo Backend: http://localhost:8080
+echo Backend: http://localhost:9090
 echo Frontend: http://localhost:3000
 echo.
 echo Press any key to open the frontend in your browser...

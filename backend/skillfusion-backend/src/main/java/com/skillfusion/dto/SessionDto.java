@@ -17,8 +17,11 @@ public class SessionDto {
     private Long skillId;
     private String skillName;
     private LocalDateTime scheduledTime;
+    private String timeSlot;
+    private String proposedSlots;
     private String mode;
     private String status;
+    private String declineReason;
     private Integer duration;
     private String meetingLink;
 }

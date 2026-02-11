@@ -14,16 +14,19 @@ public class Session {
     private Long learnerId;
     private Long skillId;
     private LocalDateTime scheduledTime;
+    private String timeSlot; // e.g., "10:00 AM - 11:00 AM"
+    private String proposedSlots; // JSON array of proposed slots
     private String mode; // VIDEO, CHAT, IN_PERSON
-    private String status; // PENDING, CONFIRMED, COMPLETED, CANCELLED
+    private String status; // PENDING, ACCEPTED, CONFIRMED, DECLINED, COMPLETED, CANCELLED
+    private String declineReason;
     private Integer duration; // in minutes
     private String meetingLink;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
-    
+
     // Constructor without id
     public Session(Long teacherId, Long learnerId, Long skillId, LocalDateTime scheduledTime,
-                   String mode, String status, Integer duration, String meetingLink) {
+            String mode, String status, Integer duration, String meetingLink) {
         this.teacherId = teacherId;
         this.learnerId = learnerId;
         this.skillId = skillId;

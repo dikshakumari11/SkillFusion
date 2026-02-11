@@ -1,7 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { useAuth } from '../context/AuthContext';
 import Navbar from '../components/Navbar';
-import socketService from '../services/socketService';
 
 const Chat = () => {
     const { user } = useAuth();
@@ -13,24 +12,13 @@ const Chat = () => {
 
     useEffect(() => {
         if (user?.userId) {
-            socketService.connect(user.userId);
-
-            // Listen for new messages
-            socketService.onMessage((message) => {
-                setMessages(prev => [...prev, message]);
-            });
-
-            // Mock rooms for demo
+            // Mock rooms for demo - In production, fetch from API
             setRooms([
                 { id: 'room1', name: 'Alice Johnson', lastMessage: 'See you tomorrow!' },
                 { id: 'room2', name: 'Bob Smith', lastMessage: 'Thanks for the session' },
                 { id: 'room3', name: 'Carol Davis', lastMessage: 'Looking forward to learning Python' }
             ]);
         }
-
-        return () => {
-            socketService.disconnect();
-        };
     }, [user]);
 
     useEffect(() => {
@@ -38,13 +26,8 @@ const Chat = () => {
     }, [messages]);
 
     const selectRoom = (room) => {
-        if (activeRoom) {
-            socketService.leaveRoom(activeRoom.id);
-        }
         setActiveRoom(room);
-        socketService.joinRoom(room.id);
-
-        // Mock messages for demo
+        // Mock messages for demo - In production, fetch from API
         setMessages([
             { id: 1, senderId: room.id, text: 'Hey! Ready for our session?', timestamp: new Date() },
             { id: 2, senderId: user.userId, text: 'Yes, looking forward to it!', timestamp: new Date() }
@@ -62,7 +45,7 @@ const Chat = () => {
             timestamp: new Date()
         };
 
-        socketService.sendMessage(activeRoom.id, message);
+        // In production, send via API
         setMessages(prev => [...prev, message]);
         setNewMessage('');
     };
@@ -73,6 +56,7 @@ const Chat = () => {
             <div className="container mx-auto px-6 py-8">
                 <div className="glass-card mb-6">
                     <h1 className="text-4xl font-bold gradient-text">Messages</h1>
+                    <p className="text-gray-600 mt-2">Chat with your mentors and learners</p>
                 </div>
 
                 <div className="card h-[600px] flex overflow-hidden">
@@ -115,8 +99,8 @@ const Chat = () => {
                                         >
                                             <div
                                                 className={`max-w-xs px-4 py-2 rounded-2xl ${msg.senderId === user.userId
-                                                        ? 'bg-gradient-to-r from-blue-600 to-purple-600 text-white'
-                                                        : 'bg-gray-200 text-gray-800'
+                                                    ? 'bg-gradient-to-r from-blue-600 to-purple-600 text-white'
+                                                    : 'bg-gray-200 text-gray-800'
                                                     }`}
                                             >
                                                 <p>{msg.text}</p>

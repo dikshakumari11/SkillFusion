@@ -44,6 +44,65 @@ public class AuthController {
         }
     }
 
+    @PostMapping("/forgot-password")
+    public ResponseEntity<?> forgotPassword(@RequestBody Map<String, String> request) {
+        try {
+            String email = request.get("email");
+            if (email == null || email.trim().isEmpty()) {
+                throw new RuntimeException("Email is required");
+            }
+            authService.forgotPassword(email.trim());
+
+            Map<String, String> response = new HashMap<>();
+            response.put("message", "Password reset link has been sent to your email");
+            return ResponseEntity.ok(response);
+        } catch (Exception e) {
+            Map<String, String> error = new HashMap<>();
+            error.put("error", e.getMessage());
+            return ResponseEntity.badRequest().body(error);
+        }
+    }
+
+    @PostMapping("/reset-password")
+    public ResponseEntity<?> resetPassword(@RequestBody Map<String, String> request) {
+        try {
+            String token = request.get("token");
+            String password = request.get("password");
+
+            if (token == null || token.trim().isEmpty()) {
+                throw new RuntimeException("Reset token is required");
+            }
+            if (password == null || password.length() < 6) {
+                throw new RuntimeException("Password must be at least 6 characters");
+            }
+
+            authService.resetPassword(token.trim(), password);
+
+            Map<String, String> response = new HashMap<>();
+            response.put("message", "Password has been reset successfully");
+            return ResponseEntity.ok(response);
+        } catch (Exception e) {
+            Map<String, String> error = new HashMap<>();
+            error.put("error", e.getMessage());
+            return ResponseEntity.badRequest().body(error);
+        }
+    }
+
+    @GetMapping("/validate-token")
+    public ResponseEntity<?> validateToken(@RequestParam String token) {
+        try {
+            boolean isValid = authService.validateResetToken(token);
+
+            Map<String, Object> response = new HashMap<>();
+            response.put("valid", isValid);
+            return ResponseEntity.ok(response);
+        } catch (Exception e) {
+            Map<String, Object> response = new HashMap<>();
+            response.put("valid", false);
+            return ResponseEntity.ok(response);
+        }
+    }
+
     @GetMapping("/test")
     public ResponseEntity<Map<String, String>> test() {
         Map<String, String> response = new HashMap<>();
